@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil - Administration</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>EcoLogement</h2>
+                <p>Administration</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                    </svg>
+                    Tableau de bord
+                </a>
+                <a href="consumption.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                    Consommation
+                </a>
+                <a href="ranking.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                    Classement
+                </a>
+                <a href="users.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                    Utilisateurs
+                </a>
+                <a href="profile.html" class="nav-item active">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                    </svg>
+                    Profil
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../index.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/>
+                    </svg>
+                    Déconnexion
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-header">
+                <h1>Mon Profil</h1>
+                <p>Gérez vos informations et paramètres d'administration</p>
+            </div>
+
+            <!-- Profile Header -->
+            <div class="card">
+                <div class="profile-header">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <h2>Admin Principal</h2>
+                        <p>Administrateur système - EcoLogement</p>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Dernière connexion: Aujourd'hui à 14:32</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Personal Information -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Informations personnelles</h3>
+                </div>
+                <form id="adminProfileForm">
+                    <div class="form-section">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Prénom</label>
+                                <input type="text" id="firstName" name="firstName" value="Admin">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nom</label>
+                                <input type="text" id="lastName" name="lastName" value="Principal">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" value="admin@ecologement.fr">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" value="+33 1 23 45 67 89">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="role">Rôle</label>
+                            <select id="role" name="role">
+                                <option value="superadmin" selected>Super Administrateur</option>
+                                <option value="admin">Administrateur</option>
+                                <option value="moderator">Modérateur</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Sauvegarder les modifications</button>
+                </form>
+            </div>
+
+            <!-- System Settings -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Paramètres système</h3>
+                </div>
+                <div class="form-section">
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                        <div>
+                            <strong>Notifications email</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Recevoir des notifications pour les alertes système</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                        <div>
+                            <strong>Alertes de surconsommation</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Notifications en cas de pic de consommation</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                        <div>
+                            <strong>Rapports hebdomadaires</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Rapport de synthèse chaque lundi matin</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0;">
+                        <div>
+                            <strong>Accès API</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Activer l'accès à l'API pour intégrations externes</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activity Log -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Activité récente</h3>
+                    <p class="card-subtitle">Vos 10 dernières actions</p>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Action</th>
+                                <th>Description</th>
+                                <th>Date</th>
+                                <th>Statut</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Connexion</strong></td>
+                                <td>Connexion à l'interface d'administration</td>
+                                <td>Aujourd'hui, 14:32</td>
+                                <td><span class="badge success">Succès</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Export données</strong></td>
+                                <td>Export des données de consommation (Janvier 2026)</td>
+                                <td>23 Fév 2026, 10:15</td>
+                                <td><span class="badge success">Succès</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Modification utilisateur</strong></td>
+                                <td>Mise à jour du profil de Sophie Martin</td>
+                                <td>22 Fév 2026, 16:45</td>
+                                <td><span class="badge success">Succès</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Distribution récompenses</strong></td>
+                                <td>Distribution des récompenses du mois de Janvier</td>
+                                <td>01 Fév 2026, 09:00</td>
+                                <td><span class="badge success">Succès</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ajout utilisateur</strong></td>
+                                <td>Création du compte pour Emma Robert</td>
+                                <td>28 Jan 2026, 11:20</td>
+                                <td><span class="badge success">Succès</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Change Password -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Changer le mot de passe</h3>
+                </div>
+                <form id="passwordForm">
+                    <div class="form-group">
+                        <label for="currentPassword">Mot de passe actuel</label>
+                        <input type="password" id="currentPassword" name="currentPassword" placeholder="••••••••">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="newPassword">Nouveau mot de passe</label>
+                            <input type="password" id="newPassword" name="newPassword" placeholder="••••••••">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirmer le mot de passe</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="••••••••">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">Changer le mot de passe</button>
+                </form>
+            </div>
+
+            <!-- API Access -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Accès API</h3>
+                </div>
+                <div>
+                    <div style="padding: 1rem; background-color: var(--bg-secondary); border-radius: var(--radius-md); margin-bottom: 1rem;">
+                        <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Clé API</p>
+                        <div style="display: flex; gap: 1rem; align-items: center;">
+                            <code style="flex: 1; padding: 0.75rem; background-color: white; border: 1px solid var(--border-color); border-radius: var(--radius-md); font-family: monospace;">ecl_sk_live_4a3b2c1d5e6f7g8h9i0j</code>
+                            <button class="btn btn-outline">Copier</button>
+                            <button class="btn btn-outline" style="color: var(--danger-color); border-color: var(--danger-color);">Révoquer</button>
+                        </div>
+                    </div>
+                    <button class="btn btn-secondary">Générer une nouvelle clé</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/app.js"></script>
+
+    <style>
+        /* Toggle Switch */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 24px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider {
+            background-color: var(--primary-color);
+        }
+
+        input:checked + .slider:before {
+            transform: translateX(26px);
+        }
+    </style>
+</body>
+</html>

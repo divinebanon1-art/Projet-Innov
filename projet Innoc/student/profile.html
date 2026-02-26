@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil - Étudiant</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>EcoLogement</h2>
+                <p>Espace Étudiant</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                    </svg>
+                    Tableau de bord
+                </a>
+                <a href="consumption.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                    Consommation
+                </a>
+                <a href="ranking.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                    Classement
+                </a>
+                <a href="history.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                    Historique
+                </a>
+                <a href="profile.html" class="nav-item active">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                    </svg>
+                    Profil
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../index.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/>
+                    </svg>
+                    Déconnexion
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-header">
+                <h1>Mon Profil</h1>
+                <p>Gérez vos informations personnelles et vos préférences</p>
+            </div>
+
+            <!-- Profile Header -->
+            <div class="card">
+                <div class="profile-header">
+                    <div class="profile-avatar">JD</div>
+                    <div class="profile-info">
+                        <h2>Jean Dupont</h2>
+                        <p>Étudiant - Bâtiment A, Chambre 418</p>
+                        <p style="color: var(--primary-color); font-weight: 600; margin-top: 0.5rem;">3ème place - 25€ de récompenses ce mois</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Personal Information -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Informations personnelles</h3>
+                </div>
+                <form id="profileForm">
+                    <div class="form-section">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Prénom</label>
+                                <input type="text" id="firstName" name="firstName" value="Jean">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nom</label>
+                                <input type="text" id="lastName" name="lastName" value="Dupont">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" value="jean.dupont@univ.fr">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" value="+33 6 12 34 56 78">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Informations de résidence</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="building">Bâtiment</label>
+                                <select id="building" name="building">
+                                    <option value="a" selected>Bâtiment A</option>
+                                    <option value="b">Bâtiment B</option>
+                                    <option value="c">Bâtiment C</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="room">Chambre</label>
+                                <input type="text" id="room" name="room" value="418" readonly>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Sauvegarder les modifications</button>
+                </form>
+            </div>
+
+            <!-- Preferences -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Préférences</h3>
+                </div>
+                <div class="form-section">
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                        <div>
+                            <strong>Notifications par email</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Recevez des alertes de consommation et des conseils</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                        <div>
+                            <strong>Alertes de surconsommation</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Soyez prévenu si votre consommation est élevée</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                        <div>
+                            <strong>Rapport mensuel</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Recevez un récapitulatif mensuel de votre consommation</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0;">
+                        <div>
+                            <strong>Afficher mon profil dans le classement</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Participez au classement public</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Mes badges</h3>
+                    <p class="card-subtitle">8 badges débloqués sur 15</p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem;">
+                    <div style="text-align: center; padding: 1.5rem; background-color: var(--bg-secondary); border-radius: var(--radius-md);">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🏆</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Top 5</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">Classé dans le top 5</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background-color: var(--bg-secondary); border-radius: var(--radius-md);">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">💚</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Économe</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">Moins de 250 kWh</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background-color: var(--bg-secondary); border-radius: var(--radius-md);">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">📈</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Progressiste</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">-15% en 1 mois</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background-color: var(--bg-secondary); border-radius: var(--radius-md);">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🌟</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Régulier</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">30 jours actifs</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background-color: var(--bg-secondary); border-radius: var(--radius-md);">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">⚡</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Efficace</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">Moins que la moyenne</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background-color: var(--bg-secondary); border-radius: var(--radius-md);">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🎯</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Objectif atteint</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">Objectif mensuel</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background-color: rgba(0,0,0,0.02); border-radius: var(--radius-md); opacity: 0.5;">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🔒</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Champion</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">1ère place</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background-color: rgba(0,0,0,0.02); border-radius: var(--radius-md); opacity: 0.5;">
+                        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🔒</div>
+                        <strong style="display: block; margin-bottom: 0.25rem;">Veteran</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary);">6 mois actifs</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Change Password -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Changer le mot de passe</h3>
+                </div>
+                <form id="passwordForm">
+                    <div class="form-group">
+                        <label for="currentPassword">Mot de passe actuel</label>
+                        <input type="password" id="currentPassword" name="currentPassword" placeholder="••••••••">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="newPassword">Nouveau mot de passe</label>
+                            <input type="password" id="newPassword" name="newPassword" placeholder="••••••••">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirmer le mot de passe</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="••••••••">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">Changer le mot de passe</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/app.js"></script>
+
+    <style>
+        /* Toggle Switch */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 24px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider {
+            background-color: var(--primary-color);
+        }
+
+        input:checked + .slider:before {
+            transform: translateX(26px);
+        }
+    </style>
+</body>
+</html>

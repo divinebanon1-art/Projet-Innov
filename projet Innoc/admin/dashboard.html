@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord - Administration</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>EcoLogement</h2>
+                <p>Administration</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                    </svg>
+                    Tableau de bord
+                </a>
+                <a href="consumption.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                    Consommation
+                </a>
+                <a href="ranking.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                    Classement
+                </a>
+                <a href="users.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                    Utilisateurs
+                </a>
+                <a href="profile.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                    </svg>
+                    Profil
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../index.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/>
+                    </svg>
+                    Déconnexion
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-header">
+                <h1>Tableau de bord - Administration</h1>
+                <p>Vue d'ensemble de la consommation énergétique du campus</p>
+            </div>
+
+            <!-- Global Statistics -->
+            <div class="stats-grid">
+                <div class="stat-card success">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">3,450 kWh</div>
+                            <div class="stat-card-label">Consommation totale (aujourd'hui)</div>
+                        </div>
+                        <div class="stat-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="stat-card-change positive">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5.293 9.707a1 1 0 010-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 01-1.414 1.414L11 7.414V15a1 1 0 11-2 0V7.414L6.707 9.707a1 1 0 01-1.414 0z"/>
+                        </svg>
+                        -12% vs mois dernier
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">1,250</div>
+                            <div class="stat-card-label">Étudiants actifs</div>
+                        </div>
+                        <div class="stat-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="stat-card-change positive">
+                        +45 ce mois
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">12</div>
+                            <div class="stat-card-label">Bâtiments surveillés</div>
+                        </div>
+                        <div class="stat-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="stat-card-change">
+                        100% opérationnels
+                    </div>
+                </div>
+
+                <div class="stat-card success">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">8,240€</div>
+                            <div class="stat-card-label">Économies réalisées (mois)</div>
+                        </div>
+                        <div class="stat-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="stat-card-change positive">
+                        +22% vs objectif
+                    </div>
+                </div>
+            </div>
+
+            <!-- Buildings Overview -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Vue d'ensemble des bâtiments</h3>
+                    <p class="card-subtitle">Consommation en temps réel</p>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Bâtiment</th>
+                                <th>Résidents</th>
+                                <th>Consommation (aujourd'hui)</th>
+                                <th>Moyenne/résident</th>
+                                <th>Évolution</th>
+                                <th>Statut</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Bâtiment A</strong></td>
+                                <td>145</td>
+                                <td>425 kWh</td>
+                                <td>2.93 kWh</td>
+                                <td><span class="badge success">-15%</span></td>
+                                <td><span class="badge success">Excellent</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bâtiment B</strong></td>
+                                <td>132</td>
+                                <td>398 kWh</td>
+                                <td>3.02 kWh</td>
+                                <td><span class="badge success">-12%</span></td>
+                                <td><span class="badge success">Excellent</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bâtiment C</strong></td>
+                                <td>128</td>
+                                <td>402 kWh</td>
+                                <td>3.14 kWh</td>
+                                <td><span class="badge success">-8%</span></td>
+                                <td><span class="badge success">Bon</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bâtiment D</strong></td>
+                                <td>118</td>
+                                <td>389 kWh</td>
+                                <td>3.30 kWh</td>
+                                <td><span class="badge warning">-3%</span></td>
+                                <td><span class="badge warning">Moyen</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bâtiment E</strong></td>
+                                <td>156</td>
+                                <td>548 kWh</td>
+                                <td>3.51 kWh</td>
+                                <td><span class="badge warning">+2%</span></td>
+                                <td><span class="badge warning">À surveiller</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bâtiment F</strong></td>
+                                <td>102</td>
+                                <td>365 kWh</td>
+                                <td>3.58 kWh</td>
+                                <td><span class="badge danger">+8%</span></td>
+                                <td><span class="badge danger">Attention</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem;">
+                <!-- Consumption Trend Chart -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Tendance de consommation globale</h3>
+                            <p class="card-subtitle">7 derniers jours</p>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="globalConsumptionChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Top Performers -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Top 5 performeurs</h3>
+                        <p class="card-subtitle">Ce mois-ci</p>
+                    </div>
+                    <div>
+                        <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <span style="font-weight: 600;">🥇 Sophie Martin</span>
+                                <span class="badge rank-1">Bât. A</span>
+                            </div>
+                            <div style="font-size: 0.9rem; color: var(--text-secondary);">215 kWh</div>
+                        </div>
+                        <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <span style="font-weight: 600;">🥈 Marie Laurent</span>
+                                <span class="badge rank-2">Bât. A</span>
+                            </div>
+                            <div style="font-size: 0.9rem; color: var(--text-secondary);">238 kWh</div>
+                        </div>
+                        <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <span style="font-weight: 600;">🥉 Jean Dupont</span>
+                                <span class="badge rank-3">Bât. A</span>
+                            </div>
+                            <div style="font-size: 0.9rem; color: var(--text-secondary);">245 kWh</div>
+                        </div>
+                        <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <span style="font-weight: 600;">Thomas Dubois</span>
+                                <span class="badge">Bât. A</span>
+                            </div>
+                            <div style="font-size: 0.9rem; color: var(--text-secondary);">267 kWh</div>
+                        </div>
+                        <div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <span style="font-weight: 600;">Claire Bernard</span>
+                                <span class="badge">Bât. A</span>
+                            </div>
+                            <div style="font-size: 0.9rem; color: var(--text-secondary);">278 kWh</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alerts and Notifications -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Alertes et notifications</h3>
+                </div>
+                <div>
+                    <div style="padding: 1rem; margin-bottom: 1rem; background-color: rgba(239, 68, 68, 0.05); border-left: 4px solid var(--danger-color); border-radius: var(--radius-md);">
+                        <div style="display: flex; justify-content: space-between; align-items: start;">
+                            <div>
+                                <strong style="color: var(--danger-color);">⚠️ Surconsommation - Bâtiment F</strong>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">Augmentation de 8% de la consommation par rapport au mois dernier</p>
+                            </div>
+                            <span style="font-size: 0.85rem; color: var(--text-secondary);">Il y a 2h</span>
+                        </div>
+                    </div>
+                    <div style="padding: 1rem; margin-bottom: 1rem; background-color: rgba(245, 158, 11, 0.05); border-left: 4px solid var(--warning-color); border-radius: var(--radius-md);">
+                        <div style="display: flex; justify-content: space-between; align-items: start;">
+                            <div>
+                                <strong style="color: var(--warning-color);">📊 Maintenance planifiée</strong>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">Maintenance des compteurs du Bâtiment E prévue demain à 9h</p>
+                            </div>
+                            <span style="font-size: 0.85rem; color: var(--text-secondary);">Il y a 5h</span>
+                        </div>
+                    </div>
+                    <div style="padding: 1rem; background-color: rgba(16, 185, 129, 0.05); border-left: 4px solid var(--success-color); border-radius: var(--radius-md);">
+                        <div style="display: flex; justify-content: space-between; align-items: start;">
+                            <div>
+                                <strong style="color: var(--success-color);">✅ Objectif atteint - Bâtiment A</strong>
+                                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">Le Bâtiment A a atteint son objectif mensuel d'économies</p>
+                            </div>
+                            <span style="font-size: 0.85rem; color: var(--text-secondary);">Hier</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/app.js"></script>
+    <script>
+        // Global consumption chart
+        const globalCtx = document.getElementById('globalConsumptionChart');
+        if (globalCtx) {
+            new Chart(globalCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'],
+                    datasets: [{
+                        label: 'Consommation totale (kWh)',
+                        data: [3250, 3100, 3400, 3150, 3300, 3550, 3450],
+                        borderColor: '#10b981',
+                        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                        tension: 0.4,
+                        fill: true
+                    }, {
+                        label: 'Objectif quotidien',
+                        data: [3800, 3800, 3800, 3800, 3800, 3800, 3800],
+                        borderColor: '#6b7280',
+                        backgroundColor: 'transparent',
+                        borderDash: [5, 5],
+                        tension: 0,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top'
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'kWh'
+                            }
+                        }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>

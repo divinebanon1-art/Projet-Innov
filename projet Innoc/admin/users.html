@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utilisateurs - Administration</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>EcoLogement</h2>
+                <p>Administration</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                    </svg>
+                    Tableau de bord
+                </a>
+                <a href="consumption.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                    Consommation
+                </a>
+                <a href="ranking.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                    Classement
+                </a>
+                <a href="users.html" class="nav-item active">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                    Utilisateurs
+                </a>
+                <a href="profile.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                    </svg>
+                    Profil
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../index.html" class="nav-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/>
+                    </svg>
+                    Déconnexion
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-header">
+                <h1>Gestion des utilisateurs</h1>
+                <p>Gérez les comptes étudiants et leurs informations</p>
+            </div>
+
+            <!-- User Stats -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">1,250</div>
+                            <div class="stat-card-label">Utilisateurs actifs</div>
+                        </div>
+                        <div class="stat-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="stat-card-change positive">
+                        +45 ce mois
+                    </div>
+                </div>
+                <div class="stat-card success">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">98.4%</div>
+                            <div class="stat-card-label">Taux d'engagement</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">12</div>
+                            <div class="stat-card-label">Nouveaux cette semaine</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card warning">
+                    <div class="stat-card-header">
+                        <div>
+                            <div class="stat-card-value">8</div>
+                            <div class="stat-card-label">À valider</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filters and Search -->
+            <div class="card">
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 250px;">
+                        <input type="text" id="searchUser" placeholder="Rechercher par nom, email ou chambre..." style="width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); font-size: 0.95rem;">
+                    </div>
+                    <select id="buildingFilter" style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); font-size: 0.95rem;">
+                        <option value="all">Tous les bâtiments</option>
+                        <option value="a">Bâtiment A</option>
+                        <option value="b">Bâtiment B</option>
+                        <option value="c">Bâtiment C</option>
+                    </select>
+                    <select id="statusFilter" style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); font-size: 0.95rem;">
+                        <option value="all">Tous les statuts</option>
+                        <option value="active">Actifs</option>
+                        <option value="inactive">Inactifs</option>
+                        <option value="pending">En attente</option>
+                    </select>
+                    <button class="btn btn-primary">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="display: inline-block; vertical-align: middle; margin-right: 0.5rem;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                        </svg>
+                        Nouvel utilisateur
+                    </button>
+                </div>
+            </div>
+
+            <!-- Users Table -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Liste des utilisateurs</h3>
+                    <p class="card-subtitle">1,250 utilisateurs au total</p>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nom</th>
+                                <th>Email</th>
+                                <th>Bâtiment</th>
+                                <th>Chambre</th>
+                                <th>Consommation</th>
+                                <th>Classement</th>
+                                <th>Statut</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Sophie Martin</strong></td>
+                                <td>sophie.martin@univ.fr</td>
+                                <td>Bât. A</td>
+                                <td>302</td>
+                                <td>215 kWh</td>
+                                <td><span class="badge rank-1">1er</span></td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Marie Laurent</strong></td>
+                                <td>marie.laurent@univ.fr</td>
+                                <td>Bât. A</td>
+                                <td>205</td>
+                                <td>238 kWh</td>
+                                <td><span class="badge rank-2">2ème</span></td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Jean Dupont</strong></td>
+                                <td>jean.dupont@univ.fr</td>
+                                <td>Bât. A</td>
+                                <td>418</td>
+                                <td>245 kWh</td>
+                                <td><span class="badge rank-3">3ème</span></td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Thomas Dubois</strong></td>
+                                <td>thomas.dubois@univ.fr</td>
+                                <td>Bât. A</td>
+                                <td>156</td>
+                                <td>267 kWh</td>
+                                <td>4ème</td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Claire Bernard</strong></td>
+                                <td>claire.bernard@univ.fr</td>
+                                <td>Bât. B</td>
+                                <td>321</td>
+                                <td>278 kWh</td>
+                                <td>5ème</td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lucas Petit</strong></td>
+                                <td>lucas.petit@univ.fr</td>
+                                <td>Bât. A</td>
+                                <td>412</td>
+                                <td>289 kWh</td>
+                                <td>6ème</td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Emma Robert</strong></td>
+                                <td>emma.robert@univ.fr</td>
+                                <td>Bât. C</td>
+                                <td>234</td>
+                                <td>302 kWh</td>
+                                <td>7ème</td>
+                                <td><span class="badge warning">En attente</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Alexandre Roux</strong></td>
+                                <td>alex.roux@univ.fr</td>
+                                <td>Bât. B</td>
+                                <td>187</td>
+                                <td>315 kWh</td>
+                                <td>8ème</td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Julie Moreau</strong></td>
+                                <td>julie.moreau@univ.fr</td>
+                                <td>Bât. C</td>
+                                <td>445</td>
+                                <td>328 kWh</td>
+                                <td>9ème</td>
+                                <td><span class="badge success">Actif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pierre Simon</strong></td>
+                                <td>pierre.simon@univ.fr</td>
+                                <td>Bât. A</td>
+                                <td>298</td>
+                                <td>342 kWh</td>
+                                <td>10ème</td>
+                                <td><span class="badge">Inactif</span></td>
+                                <td>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; margin-right: 0.5rem;">Modifier</button>
+                                    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Voir profil</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color);">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Affichage de 1-10 sur 1,250 utilisateurs</p>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">Précédent</button>
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">1</button>
+                        <button class="btn btn-primary" style="padding: 0.5rem 1rem;">2</button>
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">3</button>
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">...</button>
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">125</button>
+                        <button class="btn btn-outline" style="padding: 0.5rem 1rem;">Suivant</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Distribution Chart -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Répartition des utilisateurs par bâtiment</h3>
+                </div>
+                <div class="chart-container" style="height: 300px;">
+                    <canvas id="usersDistributionChart"></canvas>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../js/app.js"></script>
+    <script>
+        // Users distribution chart
+        const distributionCtx = document.getElementById('usersDistributionChart');
+        if (distributionCtx) {
+            new Chart(distributionCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Bât. A', 'Bât. B', 'Bât. C', 'Bât. D', 'Bât. E', 'Bât. F'],
+                    datasets: [{
+                        data: [145, 132, 128, 118, 156, 102],
+                        backgroundColor: [
+                            '#3b82f6',
+                            '#10b981',
+                            '#f59e0b',
+                            '#8b5cf6',
+                            '#ef4444',
+                            '#f97316'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'right'
+                        }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
